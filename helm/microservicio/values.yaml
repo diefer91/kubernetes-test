@@ -1,0 +1,16 @@
+replicaCount: 1
+
+image:
+  repository: diefer91/kubernetes-app
+  tag: "latest"
+  pullPolicy: IfNotPresent
+
+service:
+  type: NodePort
+  port: 80
+  targetPort: 3000
+  nodePort: 30080
+
+resources:
+  limits: { cpu: 200m, memory: 128Mi }
+  requests: { cpu: 100m, memory: 64Mi }
