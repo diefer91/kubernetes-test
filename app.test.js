@@ -6,7 +6,7 @@ const app = require('./app');
 test('GET / returns API info', async () => {
   const res = await request(app).get('/');
   assert.strictEqual(res.status, 200);
-  assert.strictEqual(res.body.message, 'Tasks API');
+  assert.strictEqual(res.body.message, 'Tasks API 2');
   assert.ok(res.body.version);
 });
 
