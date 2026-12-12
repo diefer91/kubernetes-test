@@ -10,7 +10,7 @@ let tasks = [
   { id: 2, title: 'Aprender Kubernetes y Helm', done: false },
 ];
 
-app.get('/', (req, res) => res.json({ message: 'Tasks API 2', version: VERSION }));
+app.get('/', (req, res) => res.json({ message: 'Tasks API 3', version: VERSION }));
 app.get('/health', (req, res) => res.json({ status: 'ok', version: VERSION }));
 app.get('/tasks', (req, res) => res.json({ count: tasks.length, tasks }));
 app.post('/tasks', (req, res) => {
