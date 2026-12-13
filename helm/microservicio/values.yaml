@@ -2,7 +2,7 @@ replicaCount: 1
 
 image:
   repository: diefer91/kubernetes-app
-  tag: "da047cd148842006d5e1baf3bace441e155ffab9"
+  tag: "6b29ab203e770aecf7788cf9188196a8af41a700"
   pullPolicy: IfNotPresent
 
 service:
